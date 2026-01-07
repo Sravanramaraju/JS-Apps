@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="demo"></p>
+    <script>
+      //session management logic :
+      localStorage.setItem("userId", "1234"); //to set values to keys in local storage database
+      const uId = localStorage.getItem("userId"); //to retreive items using keys
+      document.getElementById("demo").innerHTML = ` User id is ${uId}`; //to check the local storage in browser : inspect -> application -> localstorage ->arrow -> ipdAddress of live port
+      //to delete it localstorage->
+      localStorage.clear();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="demo"></p>
+    <script type="module">
+      import { stdNames, employeeInfo } from "./Module3.js"; //in named import the names we are importing should be same as in js file
+      let name = stdNames[1];
+      let nameis = employeeInfo.nameis;
+      document.getElementById(
+        "demo"
+      ).innerHTML = `The List of Employees are ${name} and the name of the single employee is ${employeeInfo.nameis}`;
+    </script>
+  </body>
+</html>

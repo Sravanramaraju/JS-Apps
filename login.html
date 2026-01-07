@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #btn {
+        border-radius: 12px;
+        font-weight: bold;
+        background-color: green;
+        color: white;
+        border: 2px solid white;
+        height: 35px;
+      }
+      input {
+        border-radius: 8px;
+        border: 2px solid white;
+        width: 300px;
+        height: 50px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body style="text-align: center">
+    <h1>Login Page</h1>
+    <form
+      id="form"
+      onsubmit="return validateFunc()"
+      action="welcome.html"
+      method="get"
+    >
+      <label for="userName">username : </label>
+      <input id="userName" placeholder="username" type="text" name="username" />
+      <br /><br /><br />
+      <label for="password">password : </label>
+      <input
+        id="password"
+        placeholder="password"
+        type="password"
+        name="password"
+      /><br /><br /><br />
+      <button type="submit" id="btn">submit</button>
+    </form>
+    <script src="validate.js"></script>
+  </body>
+</html>

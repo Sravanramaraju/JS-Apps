@@ -1,0 +1,10 @@
+let paragrapgh = document.getElementById("info");
+paragrapgh.innerHTML = "Hello ";
+let para = document.querySelector("#info");
+para.append("DON bolthe!! public");
+let heading = document.getElementById("heading");
+heading.style.color = "pink";
+document.getElementById("info").setAttribute("class", "demoClass");
+let res = document.createElement("h2");
+res.innerText = "Hi in h2";
+document.body.appendChild(res);
